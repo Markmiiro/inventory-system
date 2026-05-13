@@ -1,0 +1,12 @@
+id,name,category,price,quantity
+PRD-0001,Notebook,Stationery,5000.0,50
+PRD-0002,Pen,Stationery,500.0,3
+PRD-0003,Stapler,Stationery,3000.0,20
+PRD-0004,Printer Paper,Stationery,25000.0,15
+PRD-0005,Highlighter,Stationery,2000.0,5
+PRD-0006,Calculator,Electronics,45000.0,10
+PRD-0007,USB Flash Drive,Electronics,35000.0,4
+PRD-0008,Office Chair,Furniture,250000.0,2
+PRD-0009,Desk Lamp,Electronics,55000.0,8
+PRD-0010,File Folder,Stationery,1500.0,30
+PRD-0011,HX5 4L,HELIX( PETRO),68000.0,10
